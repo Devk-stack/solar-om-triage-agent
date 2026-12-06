@@ -1,0 +1,22 @@
+{
+  "TX-02": {
+    "fault": "inverter_outage",
+    "start_date": "2026-11-02",
+    "severity": 0.25
+  },
+  "AZ-01": {
+    "fault": "soiling",
+    "start_date": "2026-09-21",
+    "severity": 0.12
+  },
+  "NV-01": {
+    "fault": "string_fault",
+    "start_date": "2026-10-16",
+    "severity": 0.08
+  },
+  "FL-01": {
+    "fault": "tracker_stuck",
+    "start_date": "2026-11-10",
+    "severity": 0.15
+  }
+}
